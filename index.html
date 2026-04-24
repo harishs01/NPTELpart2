@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sustainability Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1>Sustainability Quiz</h1>
+            <p>Test your knowledge with these 60 questions on sustainability, energy, and leadership.</p>
+            <button id="start-btn" class="primary-btn">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-container">
+                    <span id="progress-text">Question 1/60</span>
+                    <div class="progress-bar">
+                        <div id="progress-fill"></div>
+                    </div>
+                </div>
+                <div class="timer-container">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <span id="timer">60:00</span>
+                </div>
+            </div>
+
+            <div class="question-container">
+                <h2 id="question-text">Question text goes here?</h2>
+                <div id="options-container" class="options-container">
+                    <!-- Options injected here -->
+                </div>
+            </div>
+
+            <div class="quiz-footer">
+                <button id="next-btn" class="primary-btn" disabled>Next Question</button>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen">
+            <div class="score-section">
+                <h2>Quiz Complete!</h2>
+                <div class="score-circle">
+                    <span id="score-text">0/60</span>
+                </div>
+                <p id="score-message">Great job!</p>
+                <button id="restart-btn" class="primary-btn">Restart Quiz</button>
+            </div>
+
+            <div class="review-section">
+                <h3>Review Answers</h3>
+                <div id="review-container">
+                    <!-- Review items injected here -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer style="
+    text-align: center;
+    padding: 15px 0;
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 500;
+
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: transparent;
+">
+        Created with <span style="color: red;">❤️</span> by Harish
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
